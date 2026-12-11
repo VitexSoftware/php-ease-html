@@ -10,7 +10,7 @@
         }
     ],
     "require": {
-        "php": ">=8.1",
+        "php": ">=8.2",
         "vitexsoftware/ease-core": "^1.49"
     },
     "autoload": {
@@ -28,7 +28,7 @@
         }
     },
     "require-dev": {
-        "phpunit/phpunit": "*",
+        "phpunit/phpunit": "^11.5 || ^12.0 || ^13.0",
         "phpstan/phpstan": "*",
         "friendsofphp/php-cs-fixer": "^3.93",
         "ergebnis/php-cs-fixer-config": "^6.59",

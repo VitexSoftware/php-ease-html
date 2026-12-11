@@ -39,6 +39,11 @@ class Document extends Container
     public array $raiseItems = ['SetUpUser' => 'User', 'webPage', 'OutputFormat'];
 
     /**
+     * JavaScripts to be in page.
+     */
+    public array $javaScripts = [];
+
+    /**
      * A link to the last element added.
      */
     public object $lastItem;
